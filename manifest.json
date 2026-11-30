@@ -2,7 +2,7 @@
   "name": "TARA VOICE v2 — Smart Business Assistant",
   "short_name": "TARA VOICE",
   "description": "Multilingual, voice-first business assistant for Indian retail shops (Tamil, English, Tanglish).",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#0f172a",
   "theme_color": "#4f46e5",

@@ -1,10 +1,10 @@
 // TARA VOICE v2 Service Worker (Offline-first caching)
 const CACHE_NAME = 'tara-voice-v2-cache-v1';
 const ASSETS_TO_CACHE = [
-  '/',
-  '/index.html',
-  '/app.js',
-  '/manifest.json'
+  './',
+  './index.html',
+  './app.js',
+  './manifest.json'
 ];
 
 self.addEventListener('install', (event) => {
